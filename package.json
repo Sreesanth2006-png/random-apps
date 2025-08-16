@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-confetti": "^6.4.0",
+    "react-wheel-of-prizes": "^1.1.0"
+  }
+}
